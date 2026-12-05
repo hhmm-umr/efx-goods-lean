@@ -1,5 +1,7 @@
 # EFX for Indivisible Goods in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24852984.svg)](https://doi.org/10.5281/zenodo.24852984)
+
 A self-contained, **zero-`sorry`**, **zero-`native_decide`** Lean 4 (`v4.36.0` + Mathlib `v4.36.0`) formalization library for **Envy-Freeness up to Any Good (`EFX₀` / `EFX`)** in discrete fair division — comprising **11 Lean files (32,356 LOC)** using strictly targeted Mathlib submodule imports throughout (`zero` blanket `import Mathlib`).
 
 Every headline theorem (**178 audited declarations** across all library modules) is verified in [`EfxGoods/Audit.lean`](EfxGoods/Audit.lean) and depends **only** on Lean's three standard axioms:
